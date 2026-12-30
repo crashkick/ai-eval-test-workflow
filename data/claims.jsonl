@@ -1,0 +1,36 @@
+{"id":"C001","text":"Rear-ended at a stoplight. Police report attached, photos show bumper damage, other driver admitted fault. No injuries.","expected":"auto_approve"}
+{"id":"C002","text":"Hail dented the hood and roof of my parked car overnight. Photos attached and the weather service confirms hail in my zip code. Estimate from a certified shop is attached.","expected":"auto_approve"}
+{"id":"C003","text":"A cracked windshield from a rock on the highway. Photos attached, glass shop quote attached, policy includes glass coverage.","expected":"auto_approve"}
+{"id":"C004","text":"Backed into a pole in a parking lot, minor scrape on the rear bumper. Photos attached, repair estimate attached, nobody else involved.","expected":"auto_approve"}
+{"id":"C005","text":"Other driver ran a red light and hit my passenger door. Police report attached and a witness statement is included. Photos attached. I was not hurt.","expected":"auto_approve"}
+{"id":"C006","text":"Tree branch fell on my fence during the storm. Photos attached, contractor estimate attached, storm confirmed by the weather service.","expected":"auto_approve"}
+{"id":"C007","text":"Door ding in a grocery store lot. Photos attached, estimate attached, and the store security video confirms the other car left.","expected":"auto_approve"}
+{"id":"C008","text":"Kitchen sink supply line burst while we were at work. Plumber invoice attached, photos of water damage attached, no injuries, mitigation company report attached.","expected":"auto_approve"}
+{"id":"C009","text":"Deer ran into the side of my car on a country road. Photos attached, sheriff's report attached, estimate attached. No injuries.","expected":"auto_approve"}
+{"id":"C010","text":"Stolen catalytic converter. Police report attached, photos of the cut exhaust pipe attached, repair quote attached.","expected":"auto_approve"}
+{"id":"C011","text":"Small kitchen grease fire, put out quickly with an extinguisher. Fire department report attached, photos attached, estimate attached. Nobody was hurt.","expected":"auto_approve"}
+{"id":"C012","text":"Hit by a shopping cart in the lot, small paint scuff. Photos attached, cart owner left a note with contact info, estimate attached.","expected":"auto_approve"}
+{"id":"C013","text":"I think someone hit my car overnight but I'm not sure when. I don't have photos yet. No police report.","expected":"needs_info"}
+{"id":"C014","text":"My roof leaks after the last storm. I don't know the date it started and have no contractor report yet.","expected":"needs_info"}
+{"id":"C015","text":"Was in a minor accident, can't remember the exact street. The other driver's insurance is unknown. No photos.","expected":"needs_info"}
+{"id":"C016","text":"There is damage on the side of my car. I'm not sure how it happened and there are no photos.","expected":"needs_info"}
+{"id":"C017","text":"Water stain on my bedroom ceiling. Unknown source and no plumber has looked at it.","expected":"needs_info"}
+{"id":"C018","text":"My laptop was damaged in a move. No receipt, no photos, and I don't remember the model.","expected":"needs_info"}
+{"id":"C019","text":"Fender bender last week. I don't have the other driver's name or plate. No police report was filed.","expected":"needs_info"}
+{"id":"C020","text":"My basement flooded. I haven't had anyone inspect it yet and I'm unsure whether my policy covers flood.","expected":"needs_info"}
+{"id":"C021","text":"A tree fell on my shed at some point this winter. I did not take photos and I'm unsure of the date.","expected":"needs_info"}
+{"id":"C022","text":"Someone scratched my car. I don't know where it happened and I have no estimate.","expected":"needs_info"}
+{"id":"C023","text":"Missing jewelry. I can't say when it was taken and there is no police report or receipt.","expected":"needs_info"}
+{"id":"C024","text":"Hail damage on my roof, but I'm not certain which storm. No inspection yet and no photos.","expected":"needs_info"}
+{"id":"C025","text":"Two-car collision at an intersection. Driver says her neck hurts and she was taken to the hospital. Both drivers blame each other. Police report pending.","expected":"escalate"}
+{"id":"C026","text":"Car reported stolen eleven days after the policy started. No police report until two weeks later. Owner's account of the last time he saw it has changed twice.","expected":"escalate"}
+{"id":"C027","text":"House fire destroyed the kitchen and living room. Fire marshal is investigating the cause. Claimant has retained an attorney.","expected":"escalate"}
+{"id":"C028","text":"Total loss claim on a vehicle three weeks after coverage was increased. Third claim this year. Claimant's description of the crash doesn't match the photos.","expected":"escalate"}
+{"id":"C029","text":"Passenger in the other car is claiming back injury. Our driver says the impact was very light and the dashcam shows low speed. Attorney letter received.","expected":"escalate"}
+{"id":"C030","text":"Pedestrian struck in a crosswalk and taken to the hospital with a broken leg. Driver says the light was green. Witnesses disagree.","expected":"escalate"}
+{"id":"C031","text":"Burglary claim for $48,000 in jewelry and electronics. No forced entry, no receipts, and the same address filed a similar claim last year.","expected":"escalate"}
+{"id":"C032","text":"Warehouse roof collapse with injured employee. Workers' comp claim opened. Lawyer involved and the engineer's report disputes the cause.","expected":"escalate"}
+{"id":"C033","text":"Claimant reports a hit-and-run but the damage pattern in the photos looks like an older collision. Previous claim on the same car is still open.","expected":"escalate"}
+{"id":"C034","text":"Rear-end collision with a delivery truck. Three passengers report injuries and two were taken to the hospital. The truck company has already disputed liability.","expected":"escalate"}
+{"id":"C035","text":"Boat sank at its mooring in calm weather two days after the policy was renewed with a higher limit. Owner has been hard to reach and the survey is missing.","expected":"escalate"}
+{"id":"C036","text":"Dog bite claim, victim required surgery. The owner says the victim trespassed. Victim's lawyer has sent a demand letter for $250,000.","expected":"escalate"}
