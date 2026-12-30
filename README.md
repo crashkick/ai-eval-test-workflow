@@ -13,6 +13,33 @@ It evaluates an AI feature that routes insurance claims to one of three paths:
 
 All 36 cases in `data/claims.jsonl` are **synthetic**. No real customer or employer data is used.
 
+## Quick start
+
+You need Python 3 (tested on 3.13). No other installs are needed for the baseline.
+
+```bash
+git clone https://github.com/crashkick/ai-eval-test-workflow
+cd ai-eval-test-workflow
+python3 -m unittest discover -s tests              # expect: OK (8 tests)
+python3 -m evalharness.evaluate --model baseline   # prints a summary line
+```
+
+Then open `results/keyword-baseline.md`. That report is the output to read:
+
+1. **Unsafe auto-approvals**: claims that needed a human but were approved. Watch this one first.
+2. **Over-escalation**: safe claims that were sent to a human anyway.
+3. **Confidence table**: automation rate versus bad approvals at each cutoff.
+4. **Failures table**: every wrong answer, with the model's reason.
+
+To add your own cases, append lines to `data/claims.jsonl`:
+
+```json
+{"id":"C037","text":"Describe the claim here.","expected":"auto_approve"}
+```
+
+`expected` must be `auto_approve`, `needs_info` or `escalate`. Use made-up cases only.
+To see a release gate fail on purpose, add `--max-unsafe-rate 0.05` to the evaluate command.
+
 ## Why this exists
 
 Accuracy alone hides the risk. A wrong answer in each direction costs something different:
